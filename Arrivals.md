@@ -4,4 +4,4 @@ Put your arrival information here:
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|---------------|---------------------|-----------------------
-_Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Brussels South)_ | _e.g:No strict schedule, happy to adapt to share a cab_
+_Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Brussels South)_ | _e.g: No strict schedule, happy to adapt to share a cab_
