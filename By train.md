@@ -20,7 +20,7 @@ The website is available in different languages, but the itinerary search works 
 Departure: Gare de Tournai, 7500 Tournai, Belgique
 Arrival : KAIN Val de la Résistance
 
-For more details on the full journay from the trainstation to the hotel, click [here](http://tinyurl.com/zs69gr3)
+For more details on the full journey from the train station to the hotel, click [here](http://tinyurl.com/zs69gr3)
 
 ! Be very careful, "Place 2, 7521 Tournai, Belgique" (somewhere in Doornik) is not the same as "La Place 2, 7542 Tournai" (Floréal hotel),
 
