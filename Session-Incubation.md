@@ -2,12 +2,17 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+---
+
 ### Extensible FizzBuzz by Embedding a Domain-Specific Language
 By @mathiasverraes
 
 You're probably thinking, "This is insane!".
 
+
 Yes.
+
+---
 
 
 ### EXAMPLE 
