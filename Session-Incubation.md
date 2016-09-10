@@ -14,10 +14,11 @@ Yes.
 
 ---
 
-### Functional UI workshop
+### Functional UI experimental workshop
 By @clem_bouillier
 
-Try/explore different approaches: ELM, F# Fable+virtualdom...other proposition?
+Try/explore/compare different approaches: ELM, F# Fable+virtualdom...other proposition?
+NB: nothing prepared, just experimentation...
 
 ---
 
