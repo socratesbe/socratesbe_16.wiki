@@ -33,6 +33,7 @@ Try/explore/compare different approaches: ELM, F# Fable+virtualdom...other propo
 NB: nothing prepared, just experimentation...
 
 Interested: [Jo Van Eyck](https://twitter.com/jovaneyck)
+
 ---
 
 ### EXAMPLE 
