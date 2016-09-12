@@ -22,6 +22,8 @@ You're probably thinking, "This is insane!".
 
 Yes.
 
+Interested: [Jo Van Eyck](https://twitter.com/jovaneyck)
+
 ---
 
 ### Functional UI experimental workshop
@@ -30,6 +32,7 @@ By @clem_bouillier
 Try/explore/compare different approaches: ELM, F# Fable+virtualdom...other proposition?
 NB: nothing prepared, just experimentation...
 
+Interested: [Jo Van Eyck](https://twitter.com/jovaneyck)
 ---
 
 ### EXAMPLE 
