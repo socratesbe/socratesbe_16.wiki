@@ -7,7 +7,7 @@ Help us organize and make the best out of SoCraTes Belgium 2016!
 * **Slack**: https://softwarecraftsmanship.slack.com, channel #socrates_be Get an invite at http://slack.softwarecraftsmanship.org/
 
 ### Conference
-* **Hashtag:** [#socratesBE](https://twitter.com/hashtag/socratesBE) (case-insensitive)
+* **Hashtag:** [#socratesBE16](https://twitter.com/hashtag/socratesBE16) (case-insensitive)
 * **[Code of Conduct](http://socratesbe.org/#codeofconduct)**
 * **[[Session incubation]]:** share topics that you want to talk about, sessions you want to give, ...
 
