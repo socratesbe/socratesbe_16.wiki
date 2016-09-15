@@ -9,6 +9,12 @@ To book a train or check the schedule, go to [BelgianRail](http://www.belgianrai
 
 Tickets can be bought at the stations for the same price as online.
 
+#### Taxi
+From the station, you can take a taxi to our venue. During the day, taxis should be available just outside the station. 
+
+The price should be around 20EUR, according to http://www.taxicharly.com/.
+You can reach them by +32 (0)69 22 28 79, or +32 (0)495 22 28 79.
+
 ### Bus
 
 Taking the bus once you arrive at the station is a bit more difficult.
