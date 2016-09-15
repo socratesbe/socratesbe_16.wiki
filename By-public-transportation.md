@@ -13,7 +13,7 @@ Tickets can be bought at the stations for the same price as online.
 From the station, you can take a taxi to our venue. During the day, taxis should be available just outside the station. 
 
 The price should be around 20EUR, according to http://www.taxicharly.com/.
-You can reach them by +32 (0)69 22 28 79, or +32 (0)495 22 28 79.
+You can reach them by +32 (0)69 22 28 79, or +32 69 22 48 17 or +32 (0)495 22 28 79
 
 ### Bus
 
