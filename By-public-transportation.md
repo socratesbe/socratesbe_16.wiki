@@ -17,7 +17,7 @@ You can reach them by
 * **+32 (0)69 22 28 79** 
 * **+32 (0) 69 22 48 17**
 
-* you can also try +32 (0) 69 22 48 17 or +32 (0)495 22 28 79 as backup, but they are less reliable to respond. *
+*you can also try +32 (0) 69 22 48 17 or +32 (0)495 22 28 79 as backup, but they are less reliable to respond.*
 
 ### Bus
 
