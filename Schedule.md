@@ -5,7 +5,7 @@
 * **Warm-up:** 20h30
 
 ## Friday
-* **Breakfast:** 08h00 - 10h00
+* **Breakfast:** 07h00 - 9h30
 * **Market place:** 09h00
 * **Open space:** 10h00 - 13h00
 * **Lunch:** 13h00
@@ -14,7 +14,7 @@
 * **Dinner:** 19h00
 
 ## Saturday
-* **Breakfast:** 08h00 - 10h00
+* **Breakfast:** 08h00 - 10h30
 * **Market place:** 09h30
 * **Open space:** 10h00 - 13h00
 * **Lunch:** 13h00
@@ -23,6 +23,6 @@
 * **Dinner:** 19h00
 
 ## Sunday
-* **Breakfast:** 08h00 - 10h00
+* **Breakfast:** 08h00 - 10h30
 
-**Rooms need to be left by 10h00 on Sunday!**
+**Checkout needs to happen by 10h00 on Sunday!**
