@@ -36,6 +36,13 @@ Interested: [Jo Van Eyck](https://twitter.com/jovaneyck)
 
 ---
 
+### What if training market was an open marketplace led by the community
+By [@clem_bouillier](https://twitter.com/clem_bouillier)
+
+[@ouarzy](https://twitter.com/ouarzy) already presented this @socratesuk, it is called [HackYourTraining](https://www.hackyourtraining.com). We have made a first experience and I like to discuss the results with you and what could be the concept of this kind of marketplace (given we would like to avoid transaction costs, so it is NOT about creating our business model!)
+
+---
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
