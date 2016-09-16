@@ -2,11 +2,11 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Marketplace friday
 
-![](https://goo.gl/photos/7StKTPKuzXqCkBFs6)
+[Marketplace](https://goo.gl/photos/7StKTPKuzXqCkBFs6)
 
 ### Playing with projections: writing a client
 
-![](https://goo.gl/photos/NrB5useJzdAV2MKU9)
+[](https://goo.gl/photos/NrB5useJzdAV2MKU9)
 
 ## Session Ideas
 
