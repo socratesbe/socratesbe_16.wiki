@@ -10,7 +10,7 @@ Help us organize and make the best out of SoCraTes Belgium 2016!
 * **Hashtag:** [#socratesBE16](https://twitter.com/hashtag/socratesBE16) (case-insensitive)
 * **[Code of Conduct](http://socratesbe.org/#codeofconduct)**
 * **[[Session incubation]]:** share topics that you want to talk about, sessions you want to give, ...
-* **[[Conference-feedback]]: **Feedback on the conference in general**
+* **[[Conference-feedback]]:** Feedback on the conference in general
 
 ### Travel
 * **[[By Car]]**
