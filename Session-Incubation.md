@@ -1,5 +1,13 @@
 Got an idea or want to contribute to someone else's? Put it on this page, and put your session at the top of the following list, separated by horizontal bars (use `---` in Markdown).
 
+## Marketplace friday
+
+![](https://goo.gl/photos/7StKTPKuzXqCkBFs6)
+
+### Playing with projections: writing a client
+
+![](https://goo.gl/photos/NrB5useJzdAV2MKU9)
+
 ## Session Ideas
 
 ### Wrestling with legacy code
