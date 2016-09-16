@@ -6,7 +6,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ### Playing with projections: writing a client
 
-[](https://goo.gl/photos/NrB5useJzdAV2MKU9)
+[Writing a client](https://goo.gl/photos/NrB5useJzdAV2MKU9)
 
 ## Session Ideas
 
