@@ -5,12 +5,12 @@ Fr, 11:00, Clovis
 
 [Kata Description Flipchart](https://goo.gl/photos/4mhnHd9bgHYzvwHh8)
 
-Hints:
+## Hints
 In this kata (and probably also in production) you never want to have a red build. You want to be able to react to changes quickly. Don't let refactorings break your code (not even temporarily).
 
 Sometimes you need to start the next feature before you have finished what you're implementing at the moment. Don't make this shift of priorities let you lose progress on unfinished features.
 
-Task:
+## Task
 * Write a method `String encrypt(String)` that implements the Cesar Cipher (ROT13) for the 26 upper case letters of the English alphabet, e.g. `A -> N`, `N -> A`. Other characters don't exist.
 * When finished make sure that lower case characters get converted to upper case during encryption. Also leave all non-alphabet characters untouched, e.g. a space stays a space.
 * When nearly finished make sure that a custom alphabet can be given in the constructor, e.g. the ordering of the 26 characters can be changed to make the operation unpredictable.
