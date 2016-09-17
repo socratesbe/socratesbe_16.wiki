@@ -25,3 +25,5 @@ Results of a property based test approach at the bar: https://github.com/Egga/ka
 
 Results of property based test approach done within the kata (45min) by Aki and Vincent
 https://github.com/rinkkasatiainen/properties-of-wind-of-change
+
+(a link to [Property based Game of life](https://github.com/SoftDevGang/PropertiesOfLife-Kata) )
