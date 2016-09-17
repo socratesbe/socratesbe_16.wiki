@@ -6,3 +6,4 @@ Name              | Travelling by | Time of departure     | Comments
 Rabah Meradi      | Taxi          | 8H50                |
 Romain Malet      | Taxi          | 8H50                |
 [Egga](http://egga.de) | by foot | ??? | Leaving the hotel around 11am. It's ~80mins.... downhill.
+[Daniel Carral](https://dcarral.org) | ? | 09:00-11:00h | I'd like to reach Ghent, anyone doing it by 🚗? :) 
