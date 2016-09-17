@@ -1,4 +1,4 @@
-Facilitated by Jo, we use the Gilded Rose Kata to explore "approval tests" ;)
+Facilitated by [Jo Van Eyck](https://twitter.com/jovaneyck), we use the Gilded Rose Kata to explore "approval tests" ;)
 
 ## Resources
 
