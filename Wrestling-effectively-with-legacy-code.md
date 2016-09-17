@@ -1,3 +1,5 @@
+Facilitated by Jo, we use the Gilded Rose Kata to explore "approval tests" ;)
+
 ## Resources
 
 1. Starting code for the GildedRose Refactoring Kata in many programming languages:
