@@ -3,4 +3,5 @@ Taxi is needed from the hotel to the train station. Maybe people departing at ap
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|---------------|---------------------|-----------------------
-_Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Brussels South)_ | _e.g: No strict schedule, happy to adapt to share a cab_
+Rabah Meradi      | Taxi          | 8H50                |
+Romain Malet      | Taxi          | 8H50                |
