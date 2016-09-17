@@ -12,7 +12,7 @@ He explained some things he's done to automate things in his daily life... and i
 * We quickly played with wheeldecide.com.
 
 (whitespace above and below intended)
-* I turned his light on! (while watching it live via stream). Kind of cool ;)
+I turned his leaving room's light on!!!! (while watching it live via stream). Kind of cool ;)
 
 * CrashPlan: p2p backups.
 * rancher: dashboard enabling to manage different environment/hosts.
