@@ -10,7 +10,7 @@ In this kata (and probably also in production) you never want to have a red buil
 
 Sometimes you need to start the next feature before you have finished what you're implementing at the moment. Don't make this shift of priorities let you lose progress on unfinished features.
 
-This kata should not be done in pairs, but by groups of 3-6 people. The product manager (PM) reveals the feature requests one-by-one **verbally** to a representative of each group - outside of the room. Also the PM creates a lot of pressure on the representatives to deliver features as early as possible. The PM also tries to get the groups to commit on delivery times for features (still only talking to isolated representatives).
+This kata should not be done in pairs, but by groups of 3-6 people. The product manager (PM) reveals the feature requests one-by-one and verbally to a representative of each group - outside of the room. Also the PM creates a lot of pressure on the representatives to deliver features as early as possible. The PM also tries to get the groups to commit on delivery times for features (still only talking to isolated representatives).
 
 ## Task
 * Write a method `String encrypt(String)` that implements the Cesar Cipher (ROT13) for the 26 upper case letters of the English alphabet, e.g. `A -> N`, `N -> A`. Other characters don't exist.
