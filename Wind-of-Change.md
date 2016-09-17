@@ -1,8 +1,8 @@
-## Wind of Change
 Fr, 11:00, Clovis
 
-![Title Flipchart](https://goo.gl/photos/A2haf3CAq9zhLMhy8)
-![Kata Description](https://goo.gl/photos/4mhnHd9bgHYzvwHh8)
+
+[Title Flipchart](https://goo.gl/photos/A2haf3CAq9zhLMhy8)
+[Kata Description Flipchart](https://goo.gl/photos/4mhnHd9bgHYzvwHh8)
 
 Hints:
 In this kata (and probably also in production) you never want to have a red build. You want to be able to react to changes quickly. Don't let refactorings break your code (not even temporarily).
