@@ -5,3 +5,4 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|---------------|---------------------|-----------------------
 Rabah Meradi      | Taxi          | 8H50                |
 Romain Malet      | Taxi          | 8H50                |
+[Egga](http://egga.de) | by foot | ??? | Leaving the hotel around 11am. It's ~80mins.... downhill.
