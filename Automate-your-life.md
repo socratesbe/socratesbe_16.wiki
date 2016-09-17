@@ -11,8 +11,9 @@ He explained some things he's done to automate things in his daily life... and i
 * Egga mentions habitica, rpg so if you do the things you set up, you earn points, gain level...
 * We quickly played with wheeldecide.com.
 
-(whitespace above and below intended)
-I turned his leaving room's light on!!!! (while watching it live via stream). Kind of cool ;)
+------
+I turned his living room's light on!!!! (while watching it live via stream). Kind of cool ;)
+------
 
 * CrashPlan: p2p backups.
 * rancher: dashboard enabling to manage different environment/hosts.
