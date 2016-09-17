@@ -11,3 +11,5 @@
 1. Entry about this kata @ [Justin Searls' testing notes wiki](https://github.com/testdouble/contributing-tests/wiki):
 
   https://github.com/testdouble/contributing-tests/wiki/Gilded-Rose-Kata
+
+1. Sandi Metz doing the kata in an incremental way @ [RailsConf 2014 - All the Little Things by Sandi Metz](https://www.youtube.com/watch?v=8bZh5LMaSmE)
