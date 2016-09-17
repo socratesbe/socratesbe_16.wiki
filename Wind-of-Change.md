@@ -1,4 +1,4 @@
-Fr, 11:00, Clovis
+Fr, 11:00, Clovis, [Egga Hartung](https://twitter.com/egga_de)
 
 
 [Title Flipchart](https://goo.gl/photos/A2haf3CAq9zhLMhy8)
