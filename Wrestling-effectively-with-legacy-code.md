@@ -1,0 +1,13 @@
+## Resources
+
+1. Starting code for the GildedRose Refactoring Kata in many programming languages:
+
+  https://github.com/emilybache/GildedRose-Refactoring-Kata
+
+1. [Jim Weirich](https://en.wikipedia.org/wiki/Jim_Weirich)'s Ruby version for this kata, including initial test suite:
+
+  https://github.com/jimweirich/gilded_rose_kata
+
+1. Entry about this kata @ [Justin Searls' testing notes wiki](https://github.com/testdouble/contributing-tests/wiki):
+
+  https://github.com/testdouble/contributing-tests/wiki/Gilded-Rose-Kata
