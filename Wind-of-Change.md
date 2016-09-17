@@ -22,3 +22,6 @@ This kata should not be done in pairs, but by groups of 3-6 people. The product 
 * After the custom offset is finished, but before the increasing offset is finished, add the possibility to give another int that defines how often the text gets en- or decrypted.
 
 Results of a property based test approach at the bar: https://github.com/Egga/katas/blob/master/modules/porperty_based_testing/src/test/java/de/egga/CesarCipherTest.java
+
+Results of property based test approach done within the kata (45min) by Aki and Vincent
+https://github.com/rinkkasatiainen/properties-of-wind-of-change
