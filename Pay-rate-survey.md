@@ -6,6 +6,6 @@ Is it time for a raise? Time to renegotiate your contract?
 
 Please honestly and anonymously fill in current or past wages. The wages can be from you, your friends, your colleagues. As long as they are okay with you sharing it of course. :) 
 
-[Go to the survey](https://goo.gl/forms/RtSeB3SdYJQDvRdm1)
+<a href="https://goo.gl/forms/RtSeB3SdYJQDvRdm1" target="_blank">Go to the survey</a>
 
 All responses are anonymous.
